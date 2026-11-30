@@ -18,7 +18,7 @@
 window.TRIP = {
 
   // 每次改完，把日期改成今天，家人就知道看到的是新版
-  更新日期: "2026-11-27",
+  更新日期: "2026-11-30",
 
   // 臨時公告：有急事（例如集合時間改了）寫在這裡，首頁最上面會出現黃色公告
   // 沒事時保持空的 ""
@@ -318,14 +318,18 @@ window.TRIP = {
               },
               交通: ["丸之內線", "步行"],
               內容: "池袋站 → 東京 Metro 丸之內線 → 後樂園站 → 東京巨蛋。暫抓 13:30～14:00 抵達周邊，留時間拍照、買 YOASOBI 周邊、吃東西與休息。正式入場及開演時間依票面調整。",
-              連結: [["東京巨蛋", "https://www.google.com/maps?cid=5789573618784429070"]] },
+              連結: [
+                ["東京巨蛋", "https://www.google.com/maps?cid=5789573618784429070"],
+                ["Jonathan's 本鄉", "https://www.google.com/maps?cid=13344208220768251082", "家庭餐廳，巨蛋旁步行可到，開到半夜"]
+              ] },
             { 名稱: "🛍 自由組｜其餘 5 人（二選一）",
               內容: "留池袋購物：Sunshine City → Pokémon Center／角色商店 → animate 池袋總店 → 池袋晚餐。\n散步、咖啡：後樂園周邊 → 飯田橋 → 神樂坂 → 晚餐。",
               連結: [
                 ["animate 池袋總店", "https://www.google.com/maps?cid=5782044568649909786"],
                 ["神樂坂", "https://www.google.com/maps?cid=16287940556887502945"],
                 ["麵處 花田 池袋店", "https://www.google.com/maps?cid=800541765559203382", "池袋晚餐"],
-                ["Himokawa-kiryu 池袋", "https://www.google.com/maps?cid=547446121689227073", "池袋晚餐，晚上 18:00 開"]
+                ["Himokawa-kiryu 池袋", "https://www.google.com/maps?cid=547446121689227073", "池袋晚餐，晚上 18:00 開"],
+                ["Yakiniku Ushigoro 池袋", "https://www.google.com/maps?cid=13927325414981305764", "池袋晚餐，燒肉"]
               ] },
             { 名稱: "🎄 聖誕燈飾組｜2 人",
               出站: {
@@ -595,7 +599,9 @@ window.TRIP = {
               連結: [
                 ["炸豬排山家 上野店", "https://www.google.com/maps?cid=8387885465744908072", "午餐備選，上野 4-5-1"],
                 ["がぶう 上野御徒町店", "https://www.google.com/maps?cid=12613979934160069503", "炸豬排，午餐 11:30～14:30"],
-                ["BEEF REPUBLIC", "https://www.google.com/maps?cid=11360077522087130626", "牛排"]
+                ["BEEF REPUBLIC", "https://www.google.com/maps?cid=11360077522087130626", "牛排"],
+                ["COCO'S 秋葉原店", "https://www.google.com/maps?cid=10112313539100407068", "家庭餐廳，秋葉原"],
+                ["Jonathan's 秋葉原", "https://www.google.com/maps?cid=11411448859283679190", "家庭餐廳，秋葉原"]
               ] },
             { 名稱: "東京站／日本橋／銀座",
               出站: {
@@ -620,7 +626,9 @@ window.TRIP = {
                 ["BROZERS’ 日本橋高島屋店", "https://www.google.com/maps?cid=4982602078253077552", "午餐，高島屋 S.C. 新館 7 樓"],
                 ["Ginza Sony Park", "https://www.google.com/maps?cid=9650472064197369637", "下午"],
                 ["銀座伊東屋本店", "https://www.google.com/maps?cid=9979308774657714368", "下午"],
-                ["銀座佐藤養助", "https://www.google.com/maps?cid=12892562419540071658", "晚餐"]
+                ["銀座佐藤養助", "https://www.google.com/maps?cid=12892562419540071658", "晚餐"],
+                ["Gurgaon", "https://www.google.com/maps?cid=11856044147810133641", "印度咖哩，銀座 1 丁目，午晚都有開"],
+                ["Age.3", "https://www.google.com/maps?cid=17877937646834081470", "炸三明治，銀座 1 丁目，11:00～19:00"]
               ] },
             { 名稱: "池袋補逛",
               出站: {
@@ -718,7 +726,8 @@ window.TRIP = {
           { 名稱: "ビフリパ -BEEF REPUBLIC-", 分類: "美食", 類型: "牛扒", 附註: "老闆擅自加肉的上野最強牛排店", 地圖: "https://maps.google.com/?cid=11360077522087130626" },
           { 名稱: "東京とんかつ がぶう 上野御徒町店", 分類: "美食", 類型: "日式炸豬扒餐廳", 附註: "炸豬排", 地圖: "https://maps.google.com/?cid=12613979934160069503" },
           { 名稱: "炸豬排山家 上野店", 分類: "美食", 類型: "日式炸豬扒餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=8387885465744908072" },
-          { 名稱: "饗黑㐂", 分類: "美食", 類型: "拉麵店", 附註: "", 地圖: "https://maps.google.com/?cid=13726656199217205234" }
+          { 名稱: "饗黑㐂", 分類: "美食", 類型: "拉麵店", 附註: "", 地圖: "https://maps.google.com/?cid=13726656199217205234" },
+          { 名稱: "玩具店 Yamashiroya上野", 分類: "景點", 類型: "玩具舖", 附註: "", 地圖: "https://maps.google.com/?cid=10885411051918249201" }
         ]
       },
       {
@@ -753,7 +762,10 @@ window.TRIP = {
         地點: [
           { 名稱: "Isegen - Monkfish Specialty Restaurant", 分類: "美食", 類型: "鮟鱇魚料理餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=1492154886451154440" },
           { 名稱: "Extinct Media Museum", 分類: "景點", 類型: "博物館", 附註: "復古相機 博物館", 地圖: "https://maps.google.com/?cid=2515114698811222034" },
-          { 名稱: "東京巨蛋", 分類: "景點", 類型: "大球場", 附註: "", 地圖: "https://maps.google.com/?cid=5789573618784429070" }
+          { 名稱: "東京巨蛋", 分類: "景點", 類型: "大球場", 附註: "", 地圖: "https://maps.google.com/?cid=5789573618784429070" },
+          { 名稱: "COCO'S 秋葉原店", 分類: "美食", 類型: "親子餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=10112313539100407068" },
+          { 名稱: "Jonathan's", 分類: "美食", 類型: "親子餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=13344208220768251082" },
+          { 名稱: "Jonathan's Akihabara", 分類: "美食", 類型: "親子餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=11411448859283679190" }
         ]
       },
       {
@@ -766,7 +778,9 @@ window.TRIP = {
           { 名稱: "麺屋 四季~Shiki~", 分類: "美食", 類型: "拉麵", 附註: "拉麵 好像很好吃", 地圖: "https://maps.google.com/?cid=6700939650285370785" },
           { 名稱: "The Bar 草間 GINZA", 分類: "美食", 類型: "酒吧", 附註: "", 地圖: "https://maps.google.com/?cid=11049159682784733743" },
           { 名稱: "Fish Market Tsukiji Outer Market", 分類: "景點", 類型: "批發市場", 附註: "", 地圖: "https://maps.google.com/?cid=11704332758705177180" },
-          { 名稱: "濱離宮恩賜庭園", 分類: "景點", 類型: "花園", 附註: "", 地圖: "https://maps.google.com/?cid=11189930762912151578" }
+          { 名稱: "濱離宮恩賜庭園", 分類: "景點", 類型: "花園", 附註: "", 地圖: "https://maps.google.com/?cid=11189930762912151578" },
+          { 名稱: "油炸三明治專賣店 Age.3", 分類: "美食", 類型: "咖啡店", 附註: "", 地圖: "https://maps.google.com/?cid=17877937646834081470" },
+          { 名稱: "Gurgaon", 分類: "美食", 類型: "印度餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=11856044147810133641" }
         ]
       },
       {
@@ -776,7 +790,9 @@ window.TRIP = {
           { 名稱: "KIDDYLAND Shinjuku", 分類: "景點", 類型: "雜貨舖", 附註: "", 地圖: "https://maps.google.com/?cid=15038129067309236490" },
           { 名稱: "Shabushabu Niimura", 分類: "美食", 類型: "涮涮鍋", 附註: "", 地圖: "https://maps.google.com/?cid=9413293602621133639" },
           { 名稱: "MACAPRESSO TOKYO", 分類: "美食", 類型: "咖啡店", 附註: "", 地圖: "https://maps.google.com/?cid=202066097884140152" },
-          { 名稱: "居酒屋 たん焼 忍", 分類: "美食", 類型: "日式牛舌餐廳", 附註: "專賣各種牛肉料理的居酒屋", 地圖: "https://maps.google.com/?cid=17083713669973561218" }
+          { 名稱: "居酒屋 たん焼 忍", 分類: "美食", 類型: "日式牛舌餐廳", 附註: "專賣各種牛肉料理的居酒屋", 地圖: "https://maps.google.com/?cid=17083713669973561218" },
+          { 名稱: "焼肉 うしごろ 新宿三丁目店", 分類: "美食", 類型: "日式燒肉餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=17500119824352499098" },
+          { 名稱: "Yodobashi Camera Shinjuku Nishiguchi Hobby & Toy Pavilion", 分類: "景點", 類型: "電器舖", 附註: "", 地圖: "https://maps.google.com/?cid=6101559072860397768" }
         ]
       },
       {
@@ -787,7 +803,9 @@ window.TRIP = {
           { 名稱: "Yoshioka (Mejiro Main Store)", 分類: "美食", 類型: "拉麵", 附註: "「自生熟生麵 吉岡目白本店」🍜 人氣蒜頭拉麵", 地圖: "https://maps.google.com/?cid=14237898800347415108" },
           { 名稱: "太陽城", 分類: "景點", 類型: "商場", 附註: "", 地圖: "https://maps.google.com/?cid=5902843909250360002" },
           { 名稱: "Himokawa-kiryu Ikebukuro", 分類: "美食", 類型: "烏冬專門店", 附註: "", 地圖: "https://maps.google.com/?cid=547446121689227073" },
-          { 名稱: "麵處 花田 池袋店", 分類: "美食", 類型: "拉麵店", 附註: "", 地圖: "https://maps.google.com/?cid=800541765559203382" }
+          { 名稱: "麵處 花田 池袋店", 分類: "美食", 類型: "拉麵店", 附註: "", 地圖: "https://maps.google.com/?cid=800541765559203382" },
+          { 名稱: "Yakiniku Ushigoro Ikebukuro", 分類: "美食", 類型: "日式燒肉餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=13927325414981305764" },
+          { 名稱: "壁占い 池袋店", 分類: "景點", 類型: "地址", 附註: "牆壁的占卜 池袋店", 地圖: "https://maps.google.com/?cid=14040647221512812824" }
         ]
       },
       {
@@ -808,14 +826,16 @@ window.TRIP = {
           { 名稱: "Tower Records 澀谷店", 分類: "景點", 類型: "唱片店", 附註: "", 地圖: "https://maps.google.com/?cid=14445492609854821616" },
           { 名稱: "壁占い 渋谷", 分類: "景點", 類型: "商店", 附註: "牆壁的占卜", 地圖: "https://maps.google.com/?cid=7800147980425138001" },
           { 名稱: "豬排丼屋 瑞兆", 分類: "美食", 類型: "勝丼餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=4739067769474410735" },
-          { 名稱: "Joto Curry", 分類: "美食", 類型: "日式咖哩", 附註: "", 地圖: "https://maps.google.com/?cid=9913021403327720417" }
+          { 名稱: "Joto Curry", 分類: "美食", 類型: "日式咖哩", 附註: "", 地圖: "https://maps.google.com/?cid=9913021403327720417" },
+          { 名稱: "Tonkatsu Genta", 分類: "美食", 類型: "日式炸豬扒餐廳", 附註: "名偵探柯南作者的愛店", 地圖: "https://maps.google.com/?cid=9689692055896496210" }
         ]
       },
       {
         名稱: "六本木・麻布十番",
         地點: [
           { 名稱: "Iruca Tokyo Roppongi", 分類: "美食", 類型: "拉麵", 附註: "入鹿TOKYO 六本木  松露醬油拉麵", 地圖: "https://maps.google.com/?cid=10027284661028432112" },
-          { 名稱: "Pizza Strada", 分類: "美食", 類型: "意式薄餅", 附註: "", 地圖: "https://maps.google.com/?cid=12035181990932459602" }
+          { 名稱: "Pizza Strada", 分類: "美食", 類型: "意式薄餅", 附註: "", 地圖: "https://maps.google.com/?cid=12035181990932459602" },
+          { 名稱: "豬排 王龍", 分類: "美食", 類型: "日式炸豬扒餐廳", 附註: "", 地圖: "https://maps.google.com/?cid=11252820262800661711" }
         ]
       },
       {
