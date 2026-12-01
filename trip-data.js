@@ -35,7 +35,7 @@ window.TRIP = {
     "餐廳是順路備選，每餐擇一；11 人可分桌或分組用餐。",
     // 要放連結就寫成 ["文字", "網址"]
     ["日本入境申報網址：", "https://www.vjw.digital.go.jp/main/#/vjwplo001"],
-    ["Skyliner 搭乘教學影片（成田機場到東京市區）：", "https://www.youtube.com/shorts/MtlWUAyPwqk"]
+    ["Skyliner 搭乘教學影片（成田機場到日暮里站）：", "https://www.youtube.com/shorts/MtlWUAyPwqk"]
   ],
 
   住宿: {
